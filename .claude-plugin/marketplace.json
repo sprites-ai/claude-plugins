@@ -1,0 +1,16 @@
+{
+  "name": "sprites",
+  "owner": { "name": "Sprites", "email": "contact@sprites.ai" },
+  "metadata": {
+    "description": "Sprites plugins for Claude Code: run Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple ads, SEO and AI visibility from Claude Code, with every change approved by you."
+  },
+  "plugins": [
+    {
+      "name": "sprites",
+      "source": "./plugins/sprites",
+      "description": "AI marketing agent for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO. Connects the hosted Sprites MCP server.",
+      "homepage": "https://www.sprites.ai/mcp",
+      "category": "marketing"
+    }
+  ]
+}
